@@ -61,7 +61,6 @@ The project includes:
 
 ## Confusion Matrix
 
-![Confusion Matrix](screenshots/confusion_matrix.png)
 
 The model correctly classified most genuine transactions while successfully identifying a significant portion of fraudulent activities.
 
@@ -69,7 +68,6 @@ The model correctly classified most genuine transactions while successfully iden
 
 ## Fraud Distribution Analysis
 
-![Fraud Distribution](screenshots/fraud_distribution.png)
 
 The dataset is extremely imbalanced, with only 0.17% fraudulent transactions compared to 99.83% genuine transactions.
 
@@ -77,7 +75,6 @@ The dataset is extremely imbalanced, with only 0.17% fraudulent transactions com
 
 ## Transaction Amount Distribution
 
-![Transaction Distribution](screenshots/transaction_distribution.png)
 
 Most transactions involve relatively small amounts, while a few large-value transactions create a long-tail distribution.
 
@@ -85,7 +82,6 @@ Most transactions involve relatively small amounts, while a few large-value tran
 
 ## Power BI Dashboard
 
-![Power BI Dashboard](screenshots/powerbi_dashboard.png)
 
 ### Dashboard Highlights
 
